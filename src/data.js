@@ -1,0 +1,52 @@
+export const ADMIN_PIN = "1234"; // Change this before sharing with your team
+
+export const STAGES = [
+  { id:"presales",  label:"Pre-Sales",            short:"PS" },
+  { id:"discovery", label:"Discovery & Kick-Off",  short:"DK" },
+  { id:"setup",     label:"Platform Setup",        short:"SU" },
+  { id:"migration", label:"Migration",             short:"MG" },
+  { id:"build",     label:"Build & Activation",    short:"BA" },
+  { id:"operate",   label:"Operate & Optimise",    short:"OO" },
+];
+
+export const ASSET_TYPES = [
+  "Template","Framework","Document","Deck","Assessment",
+  "App","Best Practice","Runbook","Tool"
+];
+
+export const SEED_ASSETS = [
+  { id:1,  stage:"presales",  name:"Pre-Sales Questionnaire",            ai:true,  status:"ready",   type:"Template",     desc:"Structured discovery questions to qualify and scope a Snowflake engagement.",     assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:2,  stage:"presales",  name:"Estimation Framework",               ai:true,  status:"ready",   type:"Framework",    desc:"AI-assisted effort estimation model for sizing engagements.",                    assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:3,  stage:"presales",  name:"Proposal Template",                  ai:true,  status:"ready",   type:"Template",     desc:"Word/PPT template for customer-facing proposals.",                               assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:4,  stage:"presales",  name:"SOW Template",                       ai:false, status:"ready",   type:"Template",     desc:"Standard Statement of Work — legally reviewed.",                                assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:5,  stage:"presales",  name:"MSA",                                ai:false, status:"ready",   type:"Document",     desc:"Master Services Agreement template.",                                           assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:6,  stage:"presales",  name:"About Claroda Deck",                 ai:false, status:"in-use",  type:"Deck",         desc:"Master external-facing company overview deck.",                                 assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:7,  stage:"presales",  name:"Customer Readiness Assessment",      ai:true,  status:"draft",   type:"Assessment",   desc:"Streamlit app to assess customer readiness for Snowflake migration.",           assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:8,  stage:"presales",  name:"Pricing Model",                      ai:false, status:"ready",   type:"Framework",    desc:"Excel-based pricing and margin model.",                                         assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:9,  stage:"discovery", name:"Customer Onboarding Guide",          ai:false, status:"ready",   type:"Document",     desc:"Step-by-step guide sent to customers at engagement start.",                     assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:10, stage:"discovery", name:"Kick-Off Deck",                      ai:false, status:"in-use",  type:"Deck",         desc:"Standard kick-off presentation template.",                                      assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:11, stage:"discovery", name:"Discovery Questionnaire",            ai:true,  status:"in-use",  type:"Template",     desc:"Structured questions to map current-state data architecture.",                  assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:12, stage:"discovery", name:"Discovery Outcome & Solution",       ai:true,  status:"in-use",  type:"Template",     desc:"Proposed solution document post-discovery.",                                    assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:13, stage:"discovery", name:"E2E Architecture Diagrams",          ai:false, status:"in-use",  type:"Template",     desc:"Architecture diagram templates for Snowflake deployments.",                     assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:14, stage:"discovery", name:"Project Plan",                       ai:false, status:"ready",   type:"Template",     desc:"Excel project plan covering all delivery phases.",                               assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:15, stage:"setup",     name:"Snowflake Platform Setup App",       ai:true,  status:"in-use",  type:"App",          desc:"Streamlit app guiding full Snowflake platform setup.",                          assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:16, stage:"setup",     name:"Naming Convention & Best Practices", ai:true,  status:"in-use",  type:"Best Practice",desc:"Standards doc + linter script for Snowflake object naming.",                   assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:17, stage:"setup",     name:"Environment Strategy Guide",         ai:false, status:"ready",   type:"Framework",    desc:"Dev/staging/prod strategy for Snowflake environments.",                         assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:18, stage:"setup",     name:"Account & Edition Selection Guide",  ai:false, status:"ready",   type:"Framework",    desc:"Decision tree for Snowflake account type and edition.",                         assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:19, stage:"migration", name:"SQL Server → Snowflake Runbook",     ai:true,  status:"in-use",  type:"Runbook",      desc:"End-to-end migration runbook with scripts for SQL Server sources.",             assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:20, stage:"migration", name:"Oracle → Snowflake Runbook",         ai:true,  status:"draft",   type:"Runbook",      desc:"Migration runbook for Oracle source systems.",                                  assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:21, stage:"migration", name:"Postgres → Snowflake Runbook",       ai:true,  status:"in-use",  type:"Runbook",      desc:"Migration runbook for PostgreSQL sources.",                                     assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:22, stage:"migration", name:"Migration Readiness Assessment",     ai:true,  status:"in-use",  type:"Assessment",   desc:"Streamlit app to assess migration readiness and surface risks.",                assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:23, stage:"migration", name:"Data Quality Validation Framework",  ai:true,  status:"draft",   type:"Framework",    desc:"Scripts and docs for validating data quality post-migration.",                  assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:24, stage:"build",     name:"Ingestion Patterns Guide",           ai:false, status:"ready",   type:"Best Practice",desc:"Decision tree for selecting the right ingestion pattern.",                      assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:25, stage:"build",     name:"Real-Time vs Batch Framework",       ai:false, status:"ready",   type:"Framework",    desc:"Decision framework for streaming vs batch processing.",                         assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:26, stage:"build",     name:"DevOps & CI/CD Framework",           ai:true,  status:"draft",   type:"Framework",    desc:"Runbook and scripts for Snowflake CI/CD pipelines.",                            assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:27, stage:"build",     name:"Testing Utility",                    ai:true,  status:"in-use",  type:"Tool",         desc:"Python/dbt testing utility for Snowflake data pipelines.",                     assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:28, stage:"build",     name:"Cortex Analyst Semantic Accelerator",ai:true,  status:"draft",   type:"Tool",         desc:"Accelerator for building Cortex Analyst semantic models.",                      assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:29, stage:"build",     name:"Reusable Dashboard Templates",       ai:true,  status:"draft",   type:"Template",     desc:"PBI, Tableau, and Sigma dashboard starter templates.",                          assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:30, stage:"operate",   name:"Snowflake Spend Optimisation",       ai:true,  status:"in-use",  type:"App",          desc:"Streamlit app for monitoring and optimising Snowflake spend.",                 assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:31, stage:"operate",   name:"Architecture Assessment",            ai:true,  status:"in-use",  type:"App",          desc:"Streamlit app + report for ongoing architecture review.",                       assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:32, stage:"operate",   name:"Monitoring & Alerting Standards",    ai:false, status:"draft",   type:"Best Practice",desc:"Standards doc and scripts for Snowflake monitoring.",                          assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:33, stage:"operate",   name:"Executive Readout Template",         ai:false, status:"draft",   type:"Template",     desc:"Word template for monthly/quarterly executive readouts.",                       assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+  { id:34, stage:"operate",   name:"Mutual Success Plan",                ai:false, status:"draft",   type:"Template",     desc:"Joint success plan template for ongoing customer alignment.",                   assetUrl:"", guideUrl:"", otherUrl:"", pocName:"", pocEmail:"", retired:false },
+];
