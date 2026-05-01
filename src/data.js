@@ -1,4 +1,4 @@
-export const ADMIN_PIN = "1234"; // Change this before sharing with your team
+export const ADMIN_PIN = "932240"; // Change this before sharing with your team
 
 export const STAGES = [
   { id:"presales",  label:"Pre-Sales",            short:"PS" },
